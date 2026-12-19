@@ -15,7 +15,7 @@
 html{background:#e6dbf5}
 body{margin:0;color:var(--ink);font:400 19px/1.65 var(--serif);overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 body.locked{overflow:hidden;height:100vh}
-img{display:block;max-width:none;height:auto;user-select:none;-webkit-user-drag:none}
+img{display:block;max-width:none;width:auto;height:auto;user-select:none;-webkit-user-drag:none}
 h1,h2,h3{font-weight:400;line-height:1.05;margin:0}
 p{margin:0 0 .6em}
 section{position:relative}
@@ -225,7 +225,7 @@ section{position:relative}
 
 /* ---------- 8. couple ---------- */
 .couple-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:center;max-width:1060px;margin:32px auto 0}
-.pair{margin:0;text-align:center}
+.pair{margin:0;text-align:center;width:100%} /* width set so the lazy portrait cannot resize the column while it loads */
 .pair-frame{position:relative;padding:12px;border-radius:50% 50% 18px 18px/30% 30% 18px 18px;background:linear-gradient(140deg,#f6e2a6,#b8892f 45%,#f2d58c 70%,#a77a26);box-shadow:0 30px 60px rgba(60,30,90,.28)}
 .pair-frame img{width:100%;aspect-ratio:.74;object-fit:cover;border-radius:50% 50% 10px 10px/29% 29% 10px 10px}
 .pair figcaption{font-family:var(--script);font-size:52px;color:var(--plum);margin-top:.15em}
