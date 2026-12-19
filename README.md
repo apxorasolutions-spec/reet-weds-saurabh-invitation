@@ -61,41 +61,6 @@ Guests don't read this invitation, they travel through it. Every scroll moves th
 | Smooth scroll | [Lenis](https://lenis.darkroom.engineering) |
 | Hosting | [Vercel](https://vercel.com) (static) |
 
-## Project structure
-
-```
-.
-├── index.html      # every scene of the invitation
-├── style.css       # layout, palette and scene styling
-├── main.js         # scroll choreography, music, RSVP and countdown
-├── fonts.css       # self-hosted font faces
-├── art/            # painted scenes, ornaments, photos and music (WebP / MP3)
-├── fonts/          # WOFF2 font files
-├── vendor/         # GSAP, ScrollTrigger, SplitText and Lenis
-├── docs/           # screenshots used in this README
-└── vercel.json     # caching headers for Vercel
-```
-
-## Run it locally
-
-No install or build needed. Serve the folder with any static server:
-
-```bash
-git clone https://github.com/apxorasolutions-spec/reet-weds-saurabh-invitation.git
-cd reet-weds-saurabh-invitation
-python3 -m http.server 8080
-# open http://localhost:8080
-```
-
-## Deploy your own
-
-Click **Deploy with Vercel** above, or import this repository at [vercel.com/new](https://vercel.com/new). Choose the **Other** framework preset with no build command and the root folder as output. Every push to `main` redeploys automatically.
-
-## Make it yours
-
-Want an invitation like this for your own wedding? The names, dates, functions, venue, photos, music and theme can all be customised. Get in touch to have one designed for you.
-
----
 
 <div align="center">
 
