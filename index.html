@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reet weds Saurabh</title>
+<meta name="description" content="A cinematic scroll-animated wedding invitation website with a Shiva and Parvati theme. Ornate doors open with music, then the camera flies through a Himalayan arch, clouds and a starry sky, past Mount Kailash, a glowing temple and a Shivling waterfall, to the invitation, hanging golden event cards, the couple, hands meeting, a photo gallery, venue, RSVP, countdown and finale. Lavender, ivory and gold palette.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="art/sky.webp">
+</head>
+<body class="locked">
+<div class="ambient" aria-hidden="true"><img src="art/cloud3.webp" alt=""><img src="art/cloud4.webp" alt=""><img src="art/cloud1.webp" alt=""></div>
+<div class="veil" aria-hidden="true"><div class="v-wash"></div><img class="v-l" src="art/cloud1.webp" alt=""><img class="v-c" src="art/cloud3.webp" alt=""><img class="v-r" src="art/cloud2.webp" alt=""></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<!-- 0. Intro doors: tap to open, starts the music -->
+<div id="intro" role="dialog" aria-modal="true" aria-label="Wedding invitation">
+  <div class="door door-l"><i></i></div>
+  <div class="door door-r"><i></i></div>
+  <div class="seal">
+    <img class="seal-ganesh" src="art/ganesh.webp" alt="">
+    <p class="seal-hi">॥ श्री गणेशाय नमः ॥</p>
+    <p class="eyebrow">Together with their families</p>
+    <p class="seal-names">Reet <em>&amp;</em> Saurabh</p>
+    <p class="seal-date">16 · February · 2027</p>
+    <button type="button" class="open-btn"><span>Open the invitation</span></button>
+    <p class="seal-note">Tap or scroll to open</p>
+  </div>
+</div>
+
+<main>
+<!-- 1. Gate, fly-through, night sky, names -->
+<section id="gate" class="scene">
+  <picture class="sky"><source media="(max-aspect-ratio: 3/4)" srcset="art/sky-m.webp"><img src="art/sky.webp" alt=""></picture>
+  <div class="night"><img class="stars-img" src="art/stars.webp" alt=""><canvas class="stars"></canvas><div class="shoot"></div></div>
+  <img class="moon" src="art/moon.webp" alt="">
+  <div class="mtns"><img class="m-near" src="art/peaks.webp" alt=""></div>
+  <div class="clouds">
+    <img class="cloud c-far" src="art/cloud3.webp" alt=""><img class="cloud c-far" src="art/cloud4.webp" alt="">
+    <img class="cloud c-mid" src="art/cloud2.webp" alt=""><img class="cloud c-mid" src="art/cloud1.webp" alt="">
+    <img class="cloud c-near" src="art/cloud1.webp" alt=""><img class="cloud c-near" src="art/cloud2.webp" alt="">
+  </div>
+  <img class="branch" src="art/branch.webp" alt="">
+  <div class="c-wash"></div>
+  <div class="arch">
+    <img src="art/arch.webp" alt="">
+    <div class="arch-text">
+      <p class="arch-eyebrow">The wedding of</p>
+      <p class="arch-names"><span>Reet</span><em>&amp;</em><span>Saurabh</span></p>
+      <p class="arch-date">16 · 02 · 2027</p>
+    </div>
+  </div>
+  <p class="hint"><span>Scroll to begin the journey</span><i></i></p>
+  <div class="peak"><img class="pk-mist m2" src="art/cloud4.webp" alt=""><div class="pk-wrap"><img class="pk" src="art/summit.webp" alt=""><img class="trishul" src="art/trishul.webp" alt=""></div><img class="pk-mist m1" src="art/cloud3.webp" alt=""></div>
+  <h1 class="big-names"><span class="nm">Reet</span><span class="wd">weds</span><span class="nm">Saurabh</span></h1>
+</section>
+
+<!-- 2. Kailash -->
+<section id="kailash" class="scene">
+  <div class="kv"><picture><source media="(max-aspect-ratio: 1/1)" srcset="art/B01.webp"><img decoding="async" src="art/B01-wide.webp" alt="Lord Shiva and Maa Parvati on Mount Kailash with Nandi"></picture></div>
+  <div class="k-glow"></div>
+</section>
+
+<!-- 3. Blessing -->
+<section id="blessing" class="flow">
+  <header class="hd bless-hd"><p class="eyebrow rv">Om Namah Shivaya</p><h2 class="ttl split-ttl">Where Shiva and Shakti become one</h2><i class="orn rv"></i></header>
+  <div class="frame-wrap">
+    <img decoding="async" class="mframe" src="art/mframe.webp" alt="">
+    <div class="bless">
+      <img decoding="async" class="ganesh" src="art/ganesh.webp" alt="Lord Ganesha">
+      <p class="hi rv">॥ श्री गणेशाय नमः ॥</p>
+      <p class="hi rv">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</p>
+      <p class="rv kicker">With the blessings of Lord Shiva and Maa Parvati, and of our elders</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Invitation -->
+<section id="invite" class="flow">
+  <p class="eyebrow rv">You are cordially invited</p>
+  <p class="rv lead">The Sachdev and Chadha families joyfully invite you and your family to celebrate the wedding of</p>
+  <h2 class="script name-xl"><span class="split">Reet</span></h2>
+  <p class="rv par">Daughter of Smt. Nirmala Devi Sachdev &amp; Shri Muralidhar Sachdev</p>
+  <p class="rv with">with</p>
+  <h2 class="script name-xl"><span class="split">Saurabh</span></h2>
+  <p class="rv par">Son of Smt. Asha Chadha &amp; Shri Anand Chadha</p>
+  <img decoding="async" class="divider rv" src="art/I02.webp" alt="">
+</section>
+
+<!-- 5. Temple -->
+<section id="temple" class="scene">
+  <div class="t-stage">
+  <picture><source media="(max-aspect-ratio: 1/1)" srcset="art/peaks-tall.webp"><img decoding="async" class="t-back" src="art/peaks.webp" alt=""></picture>
+  <div class="t-glow"></div>
+  <img decoding="async" class="temple" src="art/C01.webp" alt="Himalayan Shiva temple glowing with diyas">
+  <img decoding="async" class="river" src="art/C03.webp" alt="A mountain river with pink blossoms">
+  <img decoding="async" class="nandi" src="art/C02.webp" alt="Nandi">
+  </div>
+</section>
+
+<!-- 6. Events -->
+<section id="events" class="flow">
+  <header class="hd"><p class="eyebrow rv">Mark your calendars</p><h2 class="ttl split-ttl">Wedding festivities</h2><i class="orn rv"></i></header>
+  <div class="cards"></div>
+  <p class="note">Function dates and times are placeholders, to be confirmed.</p>
+</section>
+
+<section class="flow interlude"><p class="hi-big rv">ॐ नमः शिवाय</p><p class="eyebrow rv">Blessed by Mahadev</p></section>
+<!-- 7. Shivling -->
+<section id="shivling" class="scene">
+  <div class="sv-world">
+    <img decoding="async" class="sv-bg" src="art/E02.webp" alt="Waterfall and trishul in the Himalayas">
+    <img decoding="async" class="linga" src="art/E01.webp" alt="Shivling with golden naag">
+  </div>
+  <div class="sv-light"></div>
+</section>
+
+<!-- 8. Meet the couple -->
+<section id="couple" class="flow">
+  <header class="hd"><p class="eyebrow rv">The bride &amp; the groom</p><h2 class="ttl split-ttl">Meet Reet &amp; Saurabh</h2><i class="orn rv"></i></header>
+  <div class="couple-grid">
+    <figure class="pair"><div class="pair-frame"><img src="art/couple.webp" alt="Reet and Saurabh" decoding="async"></div><figcaption>Reet <em>&amp;</em> Saurabh</figcaption></figure>
+    <div class="floral">
+      <p>Our hearts are full and our smiles are wide. We can hardly believe the day we dreamed of is almost here. Every memory is incomplete without the people we love, so come celebrate with us, share our joy, dance till your feet give up, and help us make this day a beautiful, laughter-filled blur we will never forget.</p>
+      <p class="sign">With love, Reet &amp; Saurabh</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Hands meet + floating photos -->
+<section id="hands" class="scene">
+  <header class="glimpse hd"><p class="eyebrow">Two souls, one journey</p><h2 class="ttl">A little glimpse of our forever</h2></header>
+  <div class="hands-stage">
+    <img decoding="async" class="hand hand-l" src="art/G01.webp" alt="Lord Shiva's hand reaching out">
+    <img decoding="async" class="hand hand-r" src="art/G02.webp" alt="The bride's hand with mehendi reaching out">
+    <div class="spark"><i></i></div>
+  </div>
+  <div class="floaters"></div>
+</section>
+
+<!-- 10. Gallery -->
+<section id="gallery" class="scene">
+  <header class="g-head hd"><p class="eyebrow">Moments</p><h2 class="ttl">Our story so far</h2></header>
+  <div class="track"></div>
+</section>
+
+<!-- 11. Venue -->
+<section id="venue" class="flow">
+  <header class="hd"><p class="eyebrow rv">Where &amp; when</p><h2 class="ttl split-ttl">Looking forward to seeing you</h2><i class="orn rv"></i></header>
+  <div class="venue-card rv">
+    <div class="v-art">
+      <img decoding="async" loading="lazy" src="art/venue.webp" alt="The lawns and arched verandah of Udaipur Field Club">
+      <p class="v-tag">Udaipur, the City of Lakes</p>
+    </div>
+    <div class="vinfo">
+      <div class="v-date"><b>16</b><span>February<br>2027</span></div>
+      <h3>Udaipur Field Club</h3>
+      <p class="v-addr">Sahelion ki Bari, Fatehpura Road, Udaipur</p>
+      <div class="tabs" role="tablist" aria-label="Functions"></div>
+      <div class="vpanel" aria-live="polite"></div>
+      <div class="v-actions"><a class="btn gold" id="v-dir" target="_blank" rel="noopener">Get directions</a><a class="btn ghost" id="v-cal" target="_blank" rel="noopener">Save the date</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="flow interlude"><p class="eyebrow rv">Saat phere, saat vachan</p><h2 class="ttl split-ttl">Forever begins</h2><i class="orn rv"></i></section>
+<!-- 12. Bridal reveal -->
+<section id="bride" class="scene">
+  <img decoding="async" class="lehenga" src="art/H01.webp" alt="The bride's lehenga and mehendi feet">
+  <img decoding="async" class="joined" src="art/H02.webp" alt="Lord Shiva holding the bride's hand with a varmala">
+</section>
+
+<!-- 13. RSVP -->
+<section id="rsvp" class="flow">
+  <form id="rsvp-form" class="rsvp-card rv" novalidate>
+    <img decoding="async" class="banner" src="art/I01.webp" alt="">
+    <p class="eyebrow">Kindly respond by 31 January 2027</p>
+    <h2 class="ttl">Will you join us?</h2>
+    <div class="choice" role="radiogroup" aria-label="Attendance">
+      <label><input type="radio" id="r-yes" name="att" value="yes" checked><span>Joyfully accepts</span></label>
+      <label><input type="radio" id="r-no" name="att" value="no"><span>Regretfully declines</span></label>
+    </div>
+    <div class="row2">
+      <label class="fld"><span>Your name</span><input id="r-name" name="name" required autocomplete="name" placeholder="Full name"></label>
+      <label class="fld"><span>Phone</span><input id="r-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+91"></label>
+    </div>
+    <label class="fld"><span>Number of guests</span><select id="r-guests" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select></label>
+    <fieldset class="fld"><legend>Which functions will you attend?</legend><div class="checks"></div></fieldset>
+    <label class="fld"><span>A message for the couple</span><textarea id="r-msg" name="msg" rows="3" placeholder="Your blessings and wishes"></textarea></label>
+    <button type="submit" class="btn gold wide">Send RSVP</button>
+    <p class="note">Preview only: replies are not saved yet. At launch they go to a Google Sheet.</p>
+    <div class="thanks" hidden><p class="script">Thank you</p><p>We can't wait to celebrate with you in Udaipur.</p><p class="eyebrow">#RabDiReet</p></div>
+  </form>
+</section>
+
+<!-- 14. Countdown -->
+<section id="countdown" class="scene">
+  <picture class="cd-bg"><source media="(max-aspect-ratio: 3/4)" srcset="art/J01-m.webp"><img decoding="async" src="art/J01.webp" alt=""></picture>
+  <div class="cd-in">
+    <header class="hd"><p class="eyebrow">16 February 2027 · 12 noon · Udaipur</p><h2 class="ttl">The countdown to forever</h2></header>
+    <div class="clock">
+      <div class="tile"><b id="cd-d">00</b><span>Days</span></div>
+      <div class="tile"><b id="cd-h">00</b><span>Hours</span></div>
+      <div class="tile"><b id="cd-m">00</b><span>Minutes</span></div>
+      <div class="tile"><b id="cd-s">00</b><span>Seconds</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 15. Finale -->
+<section id="finale" class="scene">
+  <div class="fin-frame"></div><div class="fin-wrap"><img decoding="async" class="fin" src="art/K01.webp" alt="Lord Shiva and Maa Parvati before the Himalayan temple"></div>
+  <div class="rays"></div>
+  <div class="fin-text"><p class="eyebrow">With love and blessings</p><p class="script fin-script"><span class="split">See you in Udaipur</span></p><p class="fin-names">Reet &amp; Saurabh · 16 . 02 . 2027</p><p class="tag">#RabDiReet</p></div>
+</section>
+</main>
+
+<canvas class="petals" aria-hidden="true"></canvas>
+<button class="music" type="button" aria-pressed="false" aria-label="Play music"><i></i><i></i><i></i><i></i></button>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="main.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
